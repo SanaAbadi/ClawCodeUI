@@ -1,0 +1,7 @@
+{"created_at_ms":1775530268640,"session_id":"session-1775530268640-0","type":"session_meta","updated_at_ms":1775531660208,"version":1}
+{"message":{"blocks":[{"text":"hello claw","type":"text"}],"role":"user"},"type":"message"}
+{"message":{"blocks":[{"text":"Hello! How can I assist you today?","type":"text"}],"role":"assistant","usage":{"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"input_tokens":3275,"output_tokens":10}},"type":"message"}
+{"message":{"blocks":[{"text":"are you a chat bot","type":"text"}],"role":"user"},"type":"message"}
+{"message":{"blocks":[{"text":"Yes, I am an AI assistant designed to help with a variety of tasks. How can I assist you further?","type":"text"}],"role":"assistant","usage":{"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"input_tokens":3299,"output_tokens":24}},"type":"message"}
+{"message":{"blocks":[{"text":"do you have acsess to my files","type":"text"}],"role":"user"},"type":"message"}
+{"message":{"blocks":[{"text":"No, I do not have access to your files or any personal information unless it has been shared with me in our conversation. My purpose is to provide assistance based on the information and instructions given by the user. If you have any specific tasks or questions related to your project or files, feel free to let me know!","type":"text"}],"role":"assistant","usage":{"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"input_tokens":3340,"output_tokens":65}},"type":"message"}
